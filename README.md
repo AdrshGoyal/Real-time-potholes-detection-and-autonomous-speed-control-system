@@ -562,6 +562,12 @@ copies of the Software.
 - 📧 Email: [Your Email]
 - 🐦 Twitter: [@YourTwitter]
 
+**Atharv Gupta**
+
+- 🔗 GitHub: [@atharv-0705](https://github.com/atharv-0705)
+- 💼 Portfolio: [Your Portfolio/Website]
+- 📧 Email: [Your Email]
+- 🐦 Twitter: [@YourTwitter]
 ### Acknowledgments
 
 - **YOLOv11l** by Ultralytics for the powerful object detection framework
