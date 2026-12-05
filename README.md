@@ -555,12 +555,17 @@ copies of the Software.
 
 ## 👤 Author
 
-**Adrsh Goyal**
+**Adarsh Goyal**
 
 - 🔗 GitHub: [@AdrshGoyal](https://github.com/AdrshGoyal)
 - 💼 Portfolio: [Your Portfolio/Website]
 - 📧 Email: [Your Email]
-- 🐦 Twitter: [@YourTwitter]
+
+**Adarsh Goyal**
+
+- 🔗 GitHub: [@AdrshGoyal](https://github.com/atharv-0705)
+- 💼 LinkedIn: https://www.linkedin.com/in/atharv-gupta-45a37b36a
+- 📧 Email: atharvgupta0705@gmail.com 
 
 ### Acknowledgments
 
@@ -650,7 +655,7 @@ ffmpeg -i input.mov -c:v libx264 -c:a aac output.mp4
 
 ### 🚀 Let's build the future of road safety together!
 
-Made with ❤️ by [Adrsh Goyal](https://github.com/AdrshGoyal)
+Made with ❤️ by [Atharv_Gupta](https://github.com/atharv-0705)
 
 [⬆ Back to Top](#-real-time-pothole-detection--autonomous-speed-control-system)
 
